@@ -308,6 +308,43 @@ Tre osservazioni per il progetto. **(a)** L'età del cane: per i pet registrati 
 
 ---
 
+## 12. Dopo la risposta: il filo che finisce su WhatsApp (dicembre 2026)
+
+Quando un cliente chiede una data dall'app e il salone risponde, il resto della conversazione si sposta su WhatsApp. L'app non ne conserva traccia.
+
+### L'esigenza di Davide (riferita da Luigi il 14 dicembre 2026)
+
+Davide ha detto a Luigi che, nella gestione delle prenotazioni via app, dopo la risposta alla richiesta di disponibilità della data lo storico della conversazione finisce interamente su WhatsApp, e lui
+
+> «perde il controllo»
+
+del flusso che segue. La richiesta, di Davide e Luigi insieme: una funzione dell'app che tenga traccia delle decisioni prese su quella prenotazione.
+
+Le parole fra virgolette sono di Davide, riportate da Luigi. Il resto è la sintesi di Luigi: non c'è ancora una risposta scritta o registrata di Davide.
+
+### Orientamento di Luigi (14 dicembre 2026)
+
+Fra le forme proposte da Cowork, Luigi propende per due, da fare insieme se il lavoro resta contenuto:
+
+- **la storia della richiesta**: una cronologia che l'app compone da ciò che sa già (richiesta inviata, alternative proposte, risposta del cliente, conferma, spostamenti dell'appuntamento), con dentro una riga scritta dal salone per ciò che accade su WhatsApp;
+- **l'esito come stato**: dopo WhatsApp il salone segna a che punto è la richiesta, così da avere l'elenco di quelle rimaste in sospeso.
+
+Resta fermo il principio della sezione 11: WhatsApp è il canale, l'app lo accompagna. Non si porta la conversazione dentro l'app.
+
+### Nota di contesto (Cowork, dicembre 2026)
+
+Misurato sul prodotto il 14/12 alle 09:52. Oggi, dopo la risposta del salone, l'app salva il dato e prepara il messaggio WhatsApp; da lì non sa più nulla. Le richieste arrivate dall'app sono 11: 3 confermate con appuntamento, 4 ritirate dal cliente, 4 rifiutate. In una delle rifiutate il cliente aveva accettato una proposta e non è nato nessun appuntamento: non sappiamo cosa sia successo. Il registro degli appuntamenti (`appointment_events`, da `GH-113`) annota chi ha creato, spostato o annullato, ma non il perché, e non copre le richieste.
+
+### Punti aperti per Davide
+
+- Quando dici che perdi il controllo, cosa ti manca di preciso: sapere **cosa si è deciso**, sapere **se il cliente ha risposto**, o sapere **chi di voi due** ha parlato con il cliente?
+- Ti è già capitato un caso concreto? Raccontacelo com'è andato.
+- Dopo WhatsApp, in quali situazioni può trovarsi una richiesta? Dillo con le parole che usate al banco (per esempio: «aspettiamo che risponda», «ci siamo messi d'accordo», «non se ne fa niente»).
+- La riga che scrivete voi: chi la scrive, e in che momento della giornata? Al volo dopo il messaggio, o a fine giornata?
+- Il cliente deve vedere qualcosa di questa storia nella sua app, o resta solo vostra?
+
+---
+
 ## Note operative
 
 Documento aperto. Ogni sezione si rivede quando emergono novità o quando le scelte di prodotto richiedono approfondimenti su un aspetto specifico.
@@ -323,3 +360,5 @@ Documento aperto. Ogni sezione si rivede quando emergono novità o quando le sce
 - *Maggio 2026 — Primo riscontro sulla preview dell'app*: nuova sezione 10 con risposta informale di Davide e Roby («soddisfatti dell'interfaccia») e decisione collaterale sulle foto Unsplash promosse a scelta finale di Fase 1.
 
 - *Agosto 2026 — Conversazione a voce sulle prenotazioni*: nuova sezione 11 dalla prima conversazione vocale del progetto (Davide + Claude voice mode + Luigi, 18/8). Chiusa la decisione D&R-2 (avviso non bloccante), definiti i campi della richiesta, lo stato "in attesa di conferma", l'alert dei periodi di piena e la politica notifiche. Fonte integrale in `conversazioni/2026-08-18-prenotazioni/`.
+
+- *Dicembre 2026 — Il filo che finisce su WhatsApp*: nuova sezione 12 dall'esigenza di Davide riferita da Luigi il 14/12 (tenere traccia nell'app delle decisioni prese dopo la risposta a una richiesta). Registrati l'orientamento di Luigi (storia della richiesta ed esito come stato) e cinque punti aperti per Davide. Nessuna risposta diretta di Davide ancora.
