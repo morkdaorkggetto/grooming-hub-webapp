@@ -333,14 +333,18 @@ Resta fermo il principio della sezione 11: WhatsApp è il canale, l'app lo accom
 
 ### Nota di contesto (Cowork, dicembre 2026)
 
-Misurato sul prodotto il 14/12 alle 09:52. Oggi, dopo la risposta del salone, l'app salva il dato e prepara il messaggio WhatsApp; da lì non sa più nulla. Le richieste arrivate dall'app sono 11: 3 confermate con appuntamento, 4 ritirate dal cliente, 4 rifiutate. In una delle rifiutate il cliente aveva accettato una proposta e non è nato nessun appuntamento: non sappiamo cosa sia successo. Il registro degli appuntamenti (`appointment_events`, da `GH-113`) annota chi ha creato, spostato o annullato, ma non il perché, e non copre le richieste.
+*Rettifica di Cowork, 14/12 ore 10:05:* nella prima stesura due domande chiedevano «chi di voi due». Le ho tolte: il salone usa un accesso solo per decisione di Luigi del 28/8, e l'app non attribuisce nulla a nessuno.
+
+Misurato sul prodotto il 14/12 alle 09:52. Oggi, dopo la risposta del salone, l'app salva il dato e prepara il messaggio WhatsApp; da lì non sa più nulla. Le richieste arrivate dall'app sono 11: 3 confermate con appuntamento, 4 ritirate dal cliente, 4 rifiutate. In una delle rifiutate il cliente aveva accettato una proposta e non è nato nessun appuntamento: non sappiamo cosa sia successo. Il registro degli appuntamenti (`appointment_events`, da `GH-113`) annota quando un appuntamento è stato creato, spostato o annullato, ma non il perché, e non copre le richieste.
+
+Misurato alle 10:03: una richiesta conserva solo il suo ultimo stato. Le alternative proposte vengono cancellate quando la richiesta si chiude, e una richiesta confermata o rifiutata non compare più nella schermata del salone.
 
 ### Punti aperti per Davide
 
-- Quando dici che perdi il controllo, cosa ti manca di preciso: sapere **cosa si è deciso**, sapere **se il cliente ha risposto**, o sapere **chi di voi due** ha parlato con il cliente?
+- Quando dici che perdi il controllo, cosa ti manca di preciso: sapere **cosa si è deciso**, sapere **se il cliente ha risposto**, o **ritrovare una richiesta** dopo che avete risposto?
 - Ti è già capitato un caso concreto? Raccontacelo com'è andato.
 - Dopo WhatsApp, in quali situazioni può trovarsi una richiesta? Dillo con le parole che usate al banco (per esempio: «aspettiamo che risponda», «ci siamo messi d'accordo», «non se ne fa niente»).
-- La riga che scrivete voi: chi la scrive, e in che momento della giornata? Al volo dopo il messaggio, o a fine giornata?
+- La riga che scrivete voi: in che momento della giornata la scrivereste? Al volo dopo il messaggio, o a fine giornata?
 - Il cliente deve vedere qualcosa di questa storia nella sua app, o resta solo vostra?
 
 ---
