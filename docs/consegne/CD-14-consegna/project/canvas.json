@@ -1,0 +1,104 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-15T05:05:53Z"
+ },
+ "title": "CD-14 · L’archivio delle richieste",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 375,
+   "h": 655,
+   "title": "Richieste · vista Da gestire"
+  },
+  "Archivio.dc.html": {
+   "x": 455,
+   "y": 0,
+   "w": 375,
+   "h": 1237,
+   "title": "Archivio · alcune richieste"
+  },
+  "Storia-nuova.dc.html": {
+   "x": 910,
+   "y": 0,
+   "w": 375,
+   "h": 718,
+   "title": "Storia · richiesta nuova, un giro di alternative"
+  },
+  "Storia-vecchia.dc.html": {
+   "x": 1365,
+   "y": 0,
+   "w": 375,
+   "h": 692,
+   "title": "Storia · richiesta vecchia, solo la fotografia"
+  },
+  "Frasi.dc.html": {
+   "x": 1820,
+   "y": 0,
+   "w": 375,
+   "h": 1129,
+   "title": "Le frasi della cronologia"
+  },
+  "Stati.dc.html": {
+   "x": 2275,
+   "y": 0,
+   "w": 375,
+   "h": 3254,
+   "title": "Archivio · i sette stati"
+  },
+  "Scheda-cane.dc.html": {
+   "x": 2730,
+   "y": 0,
+   "w": 375,
+   "h": 974,
+   "title": "Dalla scheda del cane"
+  },
+  "Largo.dc.html": {
+   "x": 0,
+   "y": 3374,
+   "w": 1365,
+   "h": 1343,
+   "title": "Schermo largo · 1365"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Archivio.dc.html",
+  "Storia-nuova.dc.html",
+  "Storia-vecchia.dc.html",
+  "Frasi.dc.html",
+  "Stati.dc.html",
+  "Scheda-cane.dc.html",
+  "Largo.dc.html"
+ ],
+ "notes": {
+  "titolo": {
+   "x": 0,
+   "y": -300,
+   "text": "CD-14 · L’archivio delle richieste",
+   "kind": "title1",
+   "maxW": 3105
+  },
+  "sintesi": {
+   "x": -440,
+   "y": 0,
+   "w": 360,
+   "text": "Una pagina, due viste: «Da gestire» resta la prima e porta l’unico numero. «Archivio» ha solo il conteggio dei suoi risultati.\n\nIn vista: la ricerca (cane o proprietario) e l’esito. Il periodo è un menu, sotto.\n\nLa storia legge il registro di GH-119: una riga per gesto, «cliente», «salone» o «sistema», mai una persona. Le richieste di prima del 15/12 dicono onestamente dove comincia il registro.\n\nScena inventata, oggi = mercoledì 20 gennaio 2027. Frasi, conteggi, misure e cosa non torna: CD-14-handoff.md."
+  }
+ },
+ "designSystems": [
+  {
+   "title": "Grooming Hub",
+   "namespace": "groominghub",
+   "artifact": "https://claude.ai/artifact/Q1XXHLBwnSL6Yn1SJGfBuV",
+   "version": "1794376076-d217",
+   "copiedAt": "2026-12-15T05:05:53Z"
+  }
+ ]
+}

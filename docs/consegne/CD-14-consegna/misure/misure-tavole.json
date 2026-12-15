@@ -1,0 +1,2248 @@
+{
+ "Main.dc.html": {
+  "inter": {
+   "h": 638.19,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Dashboard",
+     "w": 96.67,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Da gestire2",
+     "w": 169.5,
+     "h": 48
+    },
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 167.5,
+     "h": 48
+    }
+   ],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [],
+   "conta": [
+    {
+     "k": "vista",
+     "t": "2"
+    },
+    {
+     "k": "Da gestire",
+     "t": "2"
+    },
+    {
+     "k": "Da prenotare",
+     "t": "1"
+    },
+    {
+     "k": "In attesa persona",
+     "t": "1"
+    }
+   ],
+   "eventi": [],
+   "listaN": []
+  },
+  "roboto": {
+   "h": 636.19,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Dashboard",
+     "w": 90.52,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Da gestire2",
+     "w": 169.5,
+     "h": 48
+    },
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 167.5,
+     "h": 48
+    }
+   ],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [],
+   "conta": [
+    {
+     "k": "vista",
+     "t": "2"
+    },
+    {
+     "k": "Da gestire",
+     "t": "2"
+    },
+    {
+     "k": "Da prenotare",
+     "t": "1"
+    },
+    {
+     "k": "In attesa persona",
+     "t": "1"
+    }
+   ],
+   "eventi": [],
+   "listaN": []
+  }
+ },
+ "Archivio.dc.html": {
+  "inter": {
+   "h": 1220.3,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Dashboard",
+     "w": 96.67,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Da gestire2",
+     "w": 167.5,
+     "h": 48
+    },
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 169.5,
+     "h": 48
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 13/01 Bit Ugo Fittiz",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Scheda eliminataeliminata il 07/01 Lampo",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 04/01 Fiocco Marta Es",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Mostra le altre 2",
+     "w": 349,
+     "h": 44
+    }
+   ],
+   "pills": [
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "bit-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "lampo-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 349,
+     "h": 148
+    }
+   ],
+   "storia": [],
+   "conta": [
+    {
+     "k": "vista",
+     "t": "2"
+    },
+    {
+     "k": "risultati",
+     "t": "8 richieste chiuse, dalla più recente"
+    }
+   ],
+   "eventi": [],
+   "listaN": [
+    6
+   ]
+  },
+  "roboto": {
+   "h": 1220.3,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Dashboard",
+     "w": 90.52,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Da gestire2",
+     "w": 167.5,
+     "h": 48
+    },
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 169.5,
+     "h": 48
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 13/01 Bit Ugo Fittiz",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Scheda eliminataeliminata il 07/01 Lampo",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 04/01 Fiocco Marta Es",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Mostra le altre 2",
+     "w": 349,
+     "h": 44
+    }
+   ],
+   "pills": [
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "bit-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "lampo-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 349,
+     "h": 148
+    }
+   ],
+   "storia": [],
+   "conta": [
+    {
+     "k": "vista",
+     "t": "2"
+    },
+    {
+     "k": "risultati",
+     "t": "8 richieste chiuse, dalla più recente"
+    }
+   ],
+   "eventi": [],
+   "listaN": [
+    6
+   ]
+  }
+ },
+ "Storia-nuova.dc.html": {
+  "inter": {
+   "h": 701.23,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 98.2,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Apri la scheda di Pixel",
+     "w": 349,
+     "h": 44
+    }
+   ],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [
+    {
+     "w": 349,
+     "h": 661.23
+    }
+   ],
+   "conta": [],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 94.63,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    }
+   ],
+   "listaN": []
+  },
+  "roboto": {
+   "h": 701.23,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 93.38,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Apri la scheda di Pixel",
+     "w": 349,
+     "h": 44
+    }
+   ],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [
+    {
+     "w": 349,
+     "h": 661.23
+    }
+   ],
+   "conta": [],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 94.63,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    }
+   ],
+   "listaN": []
+  }
+ },
+ "Storia-vecchia.dc.html": {
+  "inter": {
+   "h": 675.39,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 98.2,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Apri la scheda di Pixel",
+     "w": 349,
+     "h": 44
+    }
+   ],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [
+    {
+     "w": 349,
+     "h": 635.39
+    }
+   ],
+   "conta": [],
+   "eventi": [
+    {
+     "h": 130.31,
+     "righe": 2
+    }
+   ],
+   "listaN": []
+  },
+  "roboto": {
+   "h": 656.55,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 93.38,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Apri la scheda di Pixel",
+     "w": 349,
+     "h": 44
+    }
+   ],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [
+    {
+     "w": 349,
+     "h": 616.55
+    }
+   ],
+   "conta": [],
+   "eventi": [
+    {
+     "h": 111.47,
+     "righe": 2
+    }
+   ],
+   "listaN": []
+  }
+ },
+ "Frasi.dc.html": {
+  "inter": {
+   "h": 1112.22,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [],
+   "conta": [],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 94.63,
+     "righe": 1
+    },
+    {
+     "h": 115.47,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 88.63,
+     "righe": 3
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 88.63,
+     "righe": 3
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    }
+   ],
+   "listaN": []
+  },
+  "roboto": {
+   "h": 1093.38,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [],
+   "pills": [],
+   "righe": [],
+   "filtri": [],
+   "storia": [],
+   "conta": [],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 94.63,
+     "righe": 1
+    },
+    {
+     "h": 115.47,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 88.63,
+     "righe": 3
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    }
+   ],
+   "listaN": []
+  }
+ },
+ "Stati.dc.html": {
+  "inter": {
+   "h": 3237.67,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 13/01 Bit Ugo Fittiz",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Mostra le altre 6",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 46
+    },
+    {
+     "t": "A",
+     "txt": "Togli i filtri",
+     "w": 94.2,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 69.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 14/09· storia dal 15/1",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 46
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 04/11· storia dal 15",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Scheda eliminataeliminata il 07/01 Lampo",
+     "w": 349,
+     "h": 112.33
+    }
+   ],
+   "pills": [
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      56,
+      95.7,
+      75.58,
+      69.91
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "bit-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-v",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-v",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "lampo-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 349,
+     "h": 148
+    },
+    {
+     "w": 349,
+     "h": 148
+    },
+    {
+     "w": 349,
+     "h": 150
+    },
+    {
+     "w": 349,
+     "h": 148
+    },
+    {
+     "w": 349,
+     "h": 150
+    }
+   ],
+   "storia": [
+    {
+     "w": 349,
+     "h": 367.42
+    }
+   ],
+   "conta": [
+    {
+     "k": "risultati",
+     "t": "8 richieste chiuse, dalla più recente"
+    },
+    {
+     "k": "risultati",
+     "t": "2 richieste ritirate, dalla più recente"
+    },
+    {
+     "k": "risultati",
+     "t": "2 richieste chiuse · dicembre 2026, dalla più recente"
+    }
+   ],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    }
+   ],
+   "listaN": [
+    2,
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  "roboto": {
+   "h": 3237.67,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 13/01 Bit Ugo Fittiz",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Mostra le altre 6",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 46
+    },
+    {
+     "t": "A",
+     "txt": "Togli i filtri",
+     "w": 90.08,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 54.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 14/09· storia dal 15/1",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 349,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 349,
+     "h": 46
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 349,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 04/11· storia dal 15",
+     "w": 349,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Scheda eliminataeliminata il 07/01 Lampo",
+     "w": 349,
+     "h": 112.33
+    }
+   ],
+   "pills": [
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      54.33,
+      89.75,
+      71.94,
+      67.27
+     ]
+    },
+    {
+     "w": 349,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "bit-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-v",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-n",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-v",
+     "w": 349,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "lampo-n",
+     "w": 349,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 349,
+     "h": 148
+    },
+    {
+     "w": 349,
+     "h": 148
+    },
+    {
+     "w": 349,
+     "h": 150
+    },
+    {
+     "w": 349,
+     "h": 148
+    },
+    {
+     "w": 349,
+     "h": 150
+    }
+   ],
+   "storia": [
+    {
+     "w": 349,
+     "h": 367.42
+    }
+   ],
+   "conta": [
+    {
+     "k": "risultati",
+     "t": "8 richieste chiuse, dalla più recente"
+    },
+    {
+     "k": "risultati",
+     "t": "2 richieste ritirate, dalla più recente"
+    },
+    {
+     "k": "risultati",
+     "t": "2 richieste chiuse · dicembre 2026, dalla più recente"
+    }
+   ],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    }
+   ],
+   "listaN": [
+    2,
+    2,
+    2,
+    1,
+    1
+   ]
+  }
+ },
+ "Scheda-cane.dc.html": {
+  "inter": {
+   "h": 957.48,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Storico delle richieste2 richieste chius",
+     "w": 335,
+     "h": 52.94
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Togli",
+     "w": 59.72,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 321,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 321,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 321,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 321,
+     "h": 112.33
+    }
+   ],
+   "pills": [
+    {
+     "w": 321,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "pixel-n",
+     "w": 321,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 321,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 321,
+     "h": 148
+    }
+   ],
+   "storia": [],
+   "conta": [
+    {
+     "k": "risultati",
+     "t": "2 richieste chiuse di Pixel, dalla più recente"
+    }
+   ],
+   "eventi": [],
+   "listaN": [
+    2
+   ]
+  },
+  "roboto": {
+   "h": 957.48,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Storico delle richieste2 richieste chius",
+     "w": 335,
+     "h": 52.94
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Togli",
+     "w": 57.52,
+     "h": 44
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 321,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 321,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 321,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 321,
+     "h": 112.33
+    }
+   ],
+   "pills": [
+    {
+     "w": 321,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "pixel-n",
+     "w": 321,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 321,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 321,
+     "h": 148
+    }
+   ],
+   "storia": [],
+   "conta": [
+    {
+     "k": "risultati",
+     "t": "2 richieste chiuse di Pixel, dalla più recente"
+    }
+   ],
+   "eventi": [],
+   "listaN": [
+    2
+   ]
+  }
+ },
+ "Largo.dc.html": {
+  "inter": {
+   "h": 1326.59,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Dashboard",
+     "w": 96.67,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Da gestire2",
+     "w": 173,
+     "h": 48
+    },
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 175,
+     "h": 48
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 594.81,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 95.7,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 75.58,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 67.91,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 210,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 13/01 Bit Ugo Fittiz",
+     "w": 640,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Scheda eliminataeliminata il 07/01 Lampo",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 04/01 Fiocco Marta Es",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 640,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 04/11· storia dal 15",
+     "w": 640,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 14/09· storia dal 15/1",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Apri la scheda di Pixel",
+     "w": 434,
+     "h": 44
+    }
+   ],
+   "pills": [
+    {
+     "w": 315.19,
+     "file": 1,
+     "larghe": [
+      58,
+      95.7,
+      75.58,
+      67.91
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "bit-n",
+     "w": 640,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "lampo-n",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-n",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-n",
+     "w": 640,
+     "h": 132.42,
+     "righeTesto": "3,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-v",
+     "w": 640,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-v",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "3,1,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 1140,
+     "h": 44
+    }
+   ],
+   "storia": [
+    {
+     "w": 434,
+     "h": 541.75
+    }
+   ],
+   "conta": [
+    {
+     "k": "vista",
+     "t": "2"
+    },
+    {
+     "k": "risultati",
+     "t": "8 richieste chiuse, dalla più recente"
+    }
+   ],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 94.63,
+     "righe": 1
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    }
+   ],
+   "listaN": [
+    8
+   ]
+  },
+  "roboto": {
+   "h": 1326.59,
+   "fraunces": true,
+   "fuori": [],
+   "tocco": [
+    {
+     "t": "A",
+     "txt": "Dashboard",
+     "w": 90.52,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Da gestire2",
+     "w": 173,
+     "h": 48
+    },
+    {
+     "t": "A",
+     "txt": "Archivio",
+     "w": 175,
+     "h": 48
+    },
+    {
+     "t": "INPUT",
+     "txt": "Cerca cane o proprietario",
+     "w": 608.72,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Tutte",
+     "w": 56.33,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Confermate",
+     "w": 89.75,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Rifiutate",
+     "w": 71.94,
+     "h": 44
+    },
+    {
+     "t": "BUTTON",
+     "txt": "Ritirate",
+     "w": 65.27,
+     "h": 44
+    },
+    {
+     "t": "SELECT",
+     "txt": "Periodo",
+     "w": 210,
+     "h": 44
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 13/01 Bit Ugo Fittiz",
+     "w": 640,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 09/01 Zeta Sara Campio",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Scheda eliminataeliminata il 07/01 Lampo",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 04/01 Fiocco Marta Es",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 18/12 Pixel Luca Pro",
+     "w": 640,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Rifiutatachiusa il 03/12· storia dal 15/",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Confermatachiusa il 04/11· storia dal 15",
+     "w": 640,
+     "h": 132.42
+    },
+    {
+     "t": "A",
+     "txt": "Ritiratachiusa il 14/09· storia dal 15/1",
+     "w": 640,
+     "h": 112.33
+    },
+    {
+     "t": "A",
+     "txt": "Apri la scheda di Pixel",
+     "w": 434,
+     "h": 44
+    }
+   ],
+   "pills": [
+    {
+     "w": 301.28,
+     "file": 1,
+     "larghe": [
+      56.33,
+      89.75,
+      71.94,
+      65.27
+     ]
+    }
+   ],
+   "righe": [
+    {
+     "id": "bit-n",
+     "w": 640,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-n",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "lampo-n",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-n",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-n",
+     "w": 640,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1"
+    },
+    {
+     "id": "pixel-v",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "fiocco-v",
+     "w": 640,
+     "h": 132.42,
+     "righeTesto": "4,1,1,1,1,1,1"
+    },
+    {
+     "id": "zeta-v",
+     "w": 640,
+     "h": 112.33,
+     "righeTesto": "4,1,1,1,1,1,1"
+    }
+   ],
+   "filtri": [
+    {
+     "w": 1140,
+     "h": 44
+    }
+   ],
+   "storia": [
+    {
+     "w": 434,
+     "h": 524.25
+    }
+   ],
+   "conta": [
+    {
+     "k": "vista",
+     "t": "2"
+    },
+    {
+     "k": "risultati",
+     "t": "8 richieste chiuse, dalla più recente"
+    }
+   ],
+   "eventi": [
+    {
+     "h": 69.78,
+     "righe": 2
+    },
+    {
+     "h": 94.63,
+     "righe": 1
+    },
+    {
+     "h": 50.94,
+     "righe": 1
+    },
+    {
+     "h": 69.78,
+     "righe": 2
+    }
+   ],
+   "listaN": [
+    8
+   ]
+  }
+ }
+}
