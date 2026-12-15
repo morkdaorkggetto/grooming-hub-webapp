@@ -248,6 +248,36 @@ Dal 1° settembre in poi il lavoro è **correzione a caldo di quella vista**, gu
 
 ## Cronologia
 
+### 14–15 dicembre 2026 — Le richieste hanno una storia (GH-119)
+
+**Attori**: Luigi, Davide (esigenza riferita), Cowork, Codex.
+
+**Decisioni prese**:
+- Davide ha detto a Luigi che dopo la risposta a una richiesta «perde il controllo» del seguito, che finisce su WhatsApp. Scritto in `docs/workflows/flussi-operativi-salone.md`, sezione 12, con cinque domande aperte per lui.
+- Luigi propende per la storia della richiesta e per l'esito come stato. Si parte dal registro delle richieste, perché ogni richiesta chiusa prima che esista perde la sua storia.
+- Nel registro non entrano i testi liberi del cliente, e chi agisce è «cliente» o «salone», mai la persona (accesso unico, decisione del 28/8).
+
+**Lavori completati**:
+- Misura del 14/12: una richiesta conserva solo l'ultimo stato; le alternative proposte si azzerano alla chiusura; una richiesta confermata o rifiutata sparisce dalla schermata del salone; `appointment_events` non è letto da nessuna schermata.
+- `GH-119` scritto il 14/12. Codex si è fermato al preflight: il demo rispondeva `28P01`. Luigi ha reimpostato la password del database del demo dal pannello; il collegamento è ripartito.
+- Atto `supabase/migrations/20261214092701_gh119_appointment_request_events.sql` applicato da Luigi sul demo; prove di Codex chiuse il 15/12 alle 04:57 (commit `b9e037e`): 65 controlli passati, residui a zero.
+- Atto applicato nel prodotto da Cowork il 15/12 alle 05:48 con il sì di Luigi. Riletto alle 05:49: 11 `SNAPSHOT` per 11 richieste, funzione con la stessa impronta del demo (`9d8a8232…`), sette funzioni e colonne invariate, lettura solo staff. Stato precedente ed esito in `supabase/rollback/gh119-prima-dell-atto.md`.
+
+**Errori di Cowork**, dichiarati:
+- detto che la cronologia era «la parte leggera» perché leggeva dati esistenti: i dati non esistevano, misurato dopo;
+- due domande per Davide chiedevano «chi di voi due», contro la decisione dell'accesso unico: tolte e rettificate nel documento.
+
+**Aperto**:
+- La prova con utente simulato sul prodotto non è stata eseguita (bloccata dallo strumento di Cowork). La prima richiesta vera dirà se il registro scrive: da rileggere.
+- Le risposte di Davide alle cinque domande, soprattutto quali esiti servono dopo WhatsApp e se il cliente deve vedere qualcosa.
+- `CD-14`: la schermata che legge il registro, dove si ritrovano le richieste chiuse, e i posti per nota ed esito.
+- Restano rinviati: atto B di `GH-103`, `GH-118`.
+
+**Prossimo passo**:
+- Push di Luigi del commit di Codex e del diario; poi `CD-14` quando Luigi lo chiede.
+
+---
+
 ### 11 novembre 2026 — Sessione nuova: ripresa misurata, e le feste entrano nel calendario
 
 **Attori**: Luigi, Cowork, Davide (per le date).
