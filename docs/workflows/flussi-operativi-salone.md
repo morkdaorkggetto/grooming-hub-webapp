@@ -322,6 +322,14 @@ del flusso che segue. La richiesta, di Davide e Luigi insieme: una funzione dell
 
 Le parole fra virgolette sono di Davide, riportate da Luigi. Il resto è la sintesi di Luigi: non c'è ancora una risposta scritta o registrata di Davide.
 
+### Risposta di Davide (15 dicembre 2026, per iscritto a Luigi)
+
+> «Non perdo il controllo: nella schermata in cui ovviamente mi vengono segnalate le richieste dei clienti non c'è più nulla, quindi io non ho uno storico e non ho la possibilità di interrogarlo.»
+
+Il messaggio è riportato da Luigi così come gli è arrivato; la punteggiatura è nostra.
+
+**Lettura di Cowork.** Davide corregge la parola: il problema non è il controllo, è la memoria. La schermata «Richieste» si svuota quando una richiesta si chiude, e non esiste un posto dove ritrovarla e fare domande alle richieste passate. Coincide con la misura del 14/12: lo staff vede solo le richieste in attesa e quelle ritirate negli ultimi giorni.
+
 ### Orientamento di Luigi (14 dicembre 2026)
 
 Fra le forme proposte da Cowork, Luigi propende per due, da fare insieme se il lavoro resta contenuto:
@@ -366,3 +374,5 @@ Documento aperto. Ogni sezione si rivede quando emergono novità o quando le sce
 - *Agosto 2026 — Conversazione a voce sulle prenotazioni*: nuova sezione 11 dalla prima conversazione vocale del progetto (Davide + Claude voice mode + Luigi, 18/8). Chiusa la decisione D&R-2 (avviso non bloccante), definiti i campi della richiesta, lo stato "in attesa di conferma", l'alert dei periodi di piena e la politica notifiche. Fonte integrale in `conversazioni/2026-08-18-prenotazioni/`.
 
 - *Dicembre 2026 — Il filo che finisce su WhatsApp*: nuova sezione 12 dall'esigenza di Davide riferita da Luigi il 14/12 (tenere traccia nell'app delle decisioni prese dopo la risposta a una richiesta). Registrati l'orientamento di Luigi (storia della richiesta ed esito come stato) e cinque punti aperti per Davide. Nessuna risposta diretta di Davide ancora.
+
+- *15 dicembre 2026 — Risposta di Davide sulla sezione 12*: il problema è lo storico che non c'è e che non si può interrogare. Integrata la sua frase.
