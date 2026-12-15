@@ -248,6 +248,32 @@ Dal 1° settembre in poi il lavoro è **correzione a caldo di quella vista**, gu
 
 ## Cronologia
 
+### 15 dicembre 2026 — L'archivio delle richieste (CD-14, GH-120)
+
+**Attori**: Luigi, Davide (per iscritto), Cowork, chat UI, Codex.
+
+**Decisioni prese**:
+- Davide: *«non perdo il controllo: nella schermata… non c'è più nulla, quindi io non ho uno storico e non ho la possibilità di interrogarlo»*. Il centro del lavoro diventa l'archivio interrogabile; nota a mano ed esito dopo WhatsApp restano fuori.
+- Luigi sugli scostamenti di `CD-14` §11: firmati 1–3 (bersagli 44px, filtro acceso con bordo, «Confermata» leggibile) solo dentro l'archivio; rifiutato 4 (pannelli); «In attesa» al posto di «In attesa persona».
+- Niente nome del proprietario nel registro. Il filtro per periodo guarda il giorno d'arrivo; le ritirate recenti restano anche in «Da gestire». Entrambi in attesa di conferma da Davide.
+- Il controllo fra stato delle richieste e ultimo evento del registro va nel controllo giornaliero (da aggiungere alle istruzioni).
+
+**Lavori completati**:
+- `CD-14` (chat UI, tavola Design e handoff), verificata dalla regia alle 06:15; consegna in `docs/consegne/CD-14-consegna/`.
+- `GH-120` (Codex, commit `30265de`): due viste nella pagina «Richieste», archivio con ricerca, esito e periodo, storia con le frasi di `CD-14`, storico dalla scheda del cane. Suite di accesso 66 su 66.
+- Vista `staff_request_archive` applicata nel prodotto da Cowork alle 10:27 con il sì di Luigi. Prova in sola lettura: staff 11 righe, cliente 0. Dettagli in `supabase/rollback/gh120-prima-dell-atto.md`.
+
+**Errori di Cowork**, dichiarati:
+- nell'incarico `CD-14` un commit di base che non poteva ancora esistere (`05a8005` invece di quello che avrebbe contenuto l'incarico);
+- «Fiocco», cane vero del salone, usato come esempio in `CD-14`.
+
+**Aperto**:
+- Push e deploy di Luigi; prova sul telefono e al banco; poi Davide.
+- Le due domande per Davide (periodo; ritirate recenti in due viste).
+- Voce del controllo giornaliero sul registro.
+
+---
+
 ### 14–15 dicembre 2026 — Le richieste hanno una storia (GH-119)
 
 **Attori**: Luigi, Davide (esigenza riferita), Cowork, Codex.
