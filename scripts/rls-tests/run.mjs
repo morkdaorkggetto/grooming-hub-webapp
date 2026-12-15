@@ -1395,6 +1395,46 @@ async function main() {
     return `${data.id}, pending`;
   });
 
+  await runTest('GH-119 storico richieste', 'staff 1 INSERT, Mario e staff estraneo 0; 9 scritture negate', async () => {
+    assert(appointmentRequest?.id, 'Richiesta di prova assente');
+    const table = 'appointment_request_events';
+    const requestId = appointmentRequest.id;
+    const read = (client) => client.from(table).select('*').eq('request_id', requestId);
+    const roles = [['staff', staff.client], ['Mario', mario.client], ['staff estraneo', foreignStaff.client]];
+    const [own, customer, foreign] = await Promise.all(roles.map(([, client]) => read(client)));
+    assertNoError(own.error, 'Lettura storico staff');
+    assert(own.data.length === 1, `Eventi staff: ${own.data.length}`);
+    const [event] = own.data;
+    assert(event.tenant_id === tenantId && event.pet_id === appointmentFixturePet.id &&
+      event.action === 'INSERT' && event.actor_kind === 'customer' && event.actor_user_id === mario.user.id &&
+      event.after_state?.status === 'pending', 'Evento iniziale non corrispondente alla richiesta di prova');
+    for (const [label, result] of [['Mario', customer], ['staff estraneo', foreign]]) {
+      assertNoError(result.error, `Lettura storico ${label}`);
+      assert(result.data.length === 0, `${label}: visibili ${result.data.length} eventi`);
+    }
+
+    const attempts = [];
+    for (const [label, client] of roles) {
+      const results = await Promise.all([
+        client.from(table).insert({
+          action: 'INSERT', actor_kind: 'customer', actor_user_id: mario.user.id, tenant_id: tenantId,
+          request_id: requestId, pet_id: event.pet_id, pet_name: event.pet_name, after_state: event.after_state,
+        }),
+        client.from(table).update({ pet_name: `${MARKER} alterato` }).eq('id', event.id),
+        client.from(table).delete().eq('id', event.id),
+      ]);
+      for (const [index, result] of results.entries()) {
+        const op = ['INSERT', 'UPDATE', 'DELETE'][index];
+        assert(result.error?.code === '42501', `${label} ${op}: ${result.error?.message || 'consentito'}`);
+        attempts.push(result.error.code);
+      }
+    }
+    const after = await read(staff.client);
+    assertNoError(after.error, 'Rilettura storico staff');
+    assert(JSON.stringify(after.data) === JSON.stringify(own.data), 'Evento di prova alterato');
+    return `staff/Mario/estraneo: 1/0/0; ${attempts.length} rifiuti 42501; evento ${event.id} invariato`;
+  });
+
   await runTest('Staff legge richiesta Mario', '1 richiesta con campi strutturati', async () => {
     const { data, error } = await staff.client
       .from('appointment_requests')
