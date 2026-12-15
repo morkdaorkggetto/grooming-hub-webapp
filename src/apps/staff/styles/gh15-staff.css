@@ -2414,6 +2414,30 @@
     grid-template-columns: 1fr;
   }
 
+  .gh-requests-page .gh-stat-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gh-requests-page .gh-stat-strip__cell {
+    padding-inline: 10px;
+  }
+
+  .gh-requests-page .gh-stat-strip__cell + .gh-stat-strip__cell {
+    border-top: 0;
+    border-left: 1px solid var(--gh-border-35);
+  }
+
+  .gh-requests-page .gh-stat-strip .gh-eyebrow--staff {
+    /* StaffKit imposta la spaziatura in linea; CD-14 vale solo qui. */
+    letter-spacing: 0.12em !important;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 359px) {
+    .gh-requests-page .gh-stat-strip__cell { padding-inline: 4px; }
+    .gh-requests-page .gh-stat-strip .gh-eyebrow--staff { letter-spacing: 0 !important; }
+  }
+
   .gh-dashboard-overview {
     grid-template-columns: 1fr;
   }

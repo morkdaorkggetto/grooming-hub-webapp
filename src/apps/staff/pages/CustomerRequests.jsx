@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
+import RequestArchive from '../components/RequestArchive';
 import { useTenant } from '../../../shared/tenant/TenantProvider';
 import { supabase } from '../../../shared/supabase/client';
 import { currentAlternativeResponse } from '../../customer/lib/appointmentResponses';
@@ -444,6 +445,8 @@ function WhatsAppHandoff({ draft, onCopy }) {
 
 export default function CustomerRequests() {
   const navigate = useNavigate();
+  const [params, setParams] = useSearchParams();
+  const archive = params.get('vista') === 'archivio';
   const { tenant } = useTenant();
   const [requests, setRequests] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -585,6 +588,15 @@ export default function CustomerRequests() {
       />
 
       <main className="gh-page-shell gh-requests-stack">
+        <div className="gh-request-views" role="group" aria-label="Vista richieste">
+          <button type="button" aria-pressed={!archive} onClick={() => setParams({})}>
+            Da gestire <span>{stats.actionable}</span>
+          </button>
+          <button type="button" aria-pressed={archive} onClick={() => !archive && setParams({ vista: 'archivio' })}>
+            Archivio
+          </button>
+        </div>
+        {archive ? <RequestArchive key={tenant?.id} /> : <>
         {error ? <ErrorState title="Le richieste restano da gestire" body={error} /> : null}
         {success ? <div className="gh-success-state" role="status">{success}</div> : null}
         <WhatsAppHandoff draft={whatsappDraft} onCopy={async () => {
@@ -595,7 +607,7 @@ export default function CustomerRequests() {
         <StatStrip items={[
           { label: 'Da gestire', value: stats.actionable },
           { label: 'Da prenotare', value: stats.needsBooking },
-          { label: 'In attesa persona', value: stats.waitingCustomer },
+          { label: 'In attesa', value: stats.waitingCustomer },
         ]} />
 
         <Panel
@@ -640,6 +652,7 @@ export default function CustomerRequests() {
             ))}
           </div>
         )}
+        </>}
       </main>
     </div>
   );

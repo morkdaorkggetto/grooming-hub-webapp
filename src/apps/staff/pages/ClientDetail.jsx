@@ -5,6 +5,7 @@ import ImageCropModal from '../../../shared/ui/ImageCropModal';
 import StorageImage from '../../../shared/ui/StorageImage';
 import Icon from '../../../shared/ui/Icon';
 import ClientQrImage from '../components/ClientQrImage';
+import { PetRequestHistoryLink } from '../components/RequestArchive';
 import VisitForm, { createEmptyVisitForm } from '../components/VisitForm';
 import {
   Button,
@@ -526,7 +527,7 @@ export default function ClientDetail() {
       <Hero
         title="Scheda cliente"
         subtitle={`${client.name} · ${client.owner}${client.breed ? ` · ${client.breed}` : ''}`}
-        right={<HeroButton onClick={() => navigate('/dashboard')}>← Indietro</HeroButton>}
+        right={<HeroButton onClick={() => navigate(location.state?.fromRequestArchive ? -1 : '/dashboard')}>← Indietro</HeroButton>}
       />
 
       <main className="gh-page-shell gh-detail-stack">
@@ -655,6 +656,7 @@ export default function ClientDetail() {
               </ul>
             </div>
           )}
+          <PetRequestHistoryLink key={clientId} petId={clientId} />
         </Panel>
 
         {promo.count > 0 && (

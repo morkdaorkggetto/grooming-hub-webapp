@@ -1532,6 +1532,19 @@ async function main() {
     return `${data.appointment_id}, approved; UPDATE cliente 0 righe/42501, note invariate`;
   });
 
+  await runTest('Archivio GH-120', 'stessa conferma: staff 1, cliente 0, altro salone 0', async () => {
+    for (const [actor, label, expected] of [[staff, 'staff', 1], [mario, 'cliente', 0], [foreignStaff, 'altro salone', 0]]) {
+      const { data, error, count } = await actor.client.from('staff_request_archive')
+        .select('request_id, outcome', { count: 'exact' })
+        .eq('tenant_id', tenantId)
+        .eq('request_id', appointmentRequest.id);
+      assertNoError(error, label);
+      assert(count === expected && data.length === expected, `${label}: ${data.length} righe, totale ${count}`);
+      if (expected) assert(data[0].outcome === 'approved', 'Conferma assente');
+    }
+    return 'righe e conteggi esatti: 1/0/0';
+  });
+
   let gh44ServiceId = null;
   let gh44FourthPetId = null;
 

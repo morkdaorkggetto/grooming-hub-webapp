@@ -1296,6 +1296,40 @@ export const getPendingAppointmentRequests = async () => {
   return readPendingAppointmentRequests(tenantId);
 };
 
+export const getRequestArchive = async ({ petId, outcome, search, period, offset = 0, limit = 6 } = {}) => {
+  const { tenantId } = await requireStaff();
+  let query = supabase.from('staff_request_archive')
+    .select('request_id,pet_id,pet_available,pet_name,owner_name,owner_phone,service_name,outcome,desired_date,time_preference,closed_at,arrived_at,scheduled_at,snapshot_at', { count: 'exact' })
+    .eq('tenant_id', tenantId)
+    .order('closed_at', { ascending: false, nullsFirst: false })
+    .order('request_id');
+  if (petId) query = query.eq('pet_id', petId);
+  if (outcome) query = query.eq('outcome', outcome);
+  if (search) query = query.ilike('search_text', `%${search.replace(/[\\%_]/g, '\\$&')}%`);
+  if (period) query = query.gte('arrived_at', period.from).lt('arrived_at', period.until);
+  const { data, count, error } = await query.range(offset, offset + limit - 1);
+  if (error) throw new Error('Non riesco a caricare l’archivio delle richieste.');
+  return { rows: data, count };
+};
+
+export const getArchivePetLabel = async (petId) => {
+  const { tenantId } = await requireStaff();
+  const { data, error } = await supabase.from('pets')
+    .select('name,customer:customers(first_name,last_name)')
+    .eq('tenant_id', tenantId).eq('id', petId).maybeSingle();
+  if (error) throw new Error('Non riesco a leggere il nome della scheda.');
+  return data && { pet_name: data.name, owner_name: customerName(relation(data.customer)) };
+};
+
+export const getRequestHistory = async (requestId) => {
+  const { tenantId } = await requireStaff();
+  const { data, error } = await supabase.from('appointment_request_events')
+    .select('id,action,occurred_at,actor_kind,before_state,after_state')
+    .eq('tenant_id', tenantId).eq('request_id', requestId).order('id');
+  if (error || !data.length) throw new Error('Non riesco a leggere la storia di questa richiesta.');
+  return data;
+};
+
 export const getAppointmentRequestsForStaff = async () => {
   const { tenantId } = await requireStaff();
   const withdrawnSince = new Date(
