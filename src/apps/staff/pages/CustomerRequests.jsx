@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { StaffWhatsAppLink } from '../components/StaffWhatsApp';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import RequestArchive from '../components/RequestArchive';
 import { useTenant } from '../../../shared/tenant/TenantProvider';
@@ -436,7 +437,7 @@ function WhatsAppHandoff({ draft, onCopy }) {
       <p className="gh-body gh-pre-wrap">{draft.message}</p>
       <p className="gh-meta">Il dato è stato salvato. Il messaggio non risulta inviato finché non lo mandi da WhatsApp.</p>
       <div className="gh-inline-actions">
-        {draft.url ? <a className="gh-btn gh-btn--whatsapp" href={draft.url} target="_blank" rel="noreferrer">Apri WhatsApp</a> : null}
+        {draft.url ? <StaffWhatsAppLink webUrl={draft.url} /> : null}
         <Button staff variant="outline" onClick={onCopy}>Copia messaggio</Button>
       </div>
     </Panel>

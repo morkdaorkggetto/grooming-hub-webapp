@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { openStaffWhatsApp, StaffWhatsAppLink } from '../components/StaffWhatsApp';
 import { useNavigate } from 'react-router-dom';
 import Modal from '../../../shared/ui/Modal';
 import {
@@ -171,7 +172,7 @@ export default function DailyAppointments() {
       return;
     }
 
-    window.open(url, '_blank', 'noopener,noreferrer');
+    openStaffWhatsApp(url);
   };
 
   const handleAbsence = async (appointment, isAbsent) => {
@@ -320,7 +321,7 @@ export default function DailyAppointments() {
             <p className="gh-body gh-pre-wrap">{whatsappDraft.message}</p>
             <p className="gh-meta">Il dato è salvato; il messaggio non risulta inviato finché non lo mandi da WhatsApp.</p>
             <div className="gh-inline-actions">
-              {whatsappDraft.url ? <a className="gh-btn gh-btn--whatsapp" href={whatsappDraft.url} target="_blank" rel="noreferrer">Apri WhatsApp</a> : null}
+              {whatsappDraft.url ? <StaffWhatsAppLink webUrl={whatsappDraft.url} /> : null}
               <Button staff variant="outline" onClick={() => navigator.clipboard?.writeText(whatsappDraft.message)}>Copia messaggio</Button>
             </div>
           </Panel>

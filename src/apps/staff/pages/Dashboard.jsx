@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { SierraChatPreference } from '../components/StaffWhatsApp';
 import { useNavigate } from 'react-router-dom';
 import { getCurrentUser, logout } from '../../../shared/supabase/client';
 import { useTenant } from '../../../shared/tenant/TenantProvider';
@@ -430,6 +431,10 @@ export default function Dashboard() {
             ))}
           </div>
         </section>
+
+        <Panel>
+          <SierraChatPreference />
+        </Panel>
 
         <Panel
           eyebrow="Clienti"

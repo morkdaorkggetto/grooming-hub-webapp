@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { openStaffWhatsApp, StaffWhatsAppLink } from '../components/StaffWhatsApp';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useTenant } from '../../../shared/tenant/TenantProvider';
 import ImageCropModal from '../../../shared/ui/ImageCropModal';
@@ -403,7 +404,7 @@ export default function ClientDetail() {
       setError('Inserisci un numero di telefono per usare WhatsApp.');
       return;
     }
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    openStaffWhatsApp(whatsappUrl);
   };
 
   const handleOpenClientCard = () => {
@@ -856,7 +857,7 @@ export default function ClientDetail() {
                 <p className="gh-invite-result__url">{customerInvite.inviteUrl}</p>
                 <p className="gh-meta">{formatInviteExpiry(customerInvite.expires_at)}</p>
                 <div className="gh-inline-actions">
-                  <a className="gh-btn gh-btn--whatsapp" href={getCustomerInviteWhatsAppUrl(customerInvite)} target="_blank" rel="noreferrer">Apri WhatsApp</a>
+                  <StaffWhatsAppLink webUrl={getCustomerInviteWhatsAppUrl(customerInvite)} />
                   <Button staff variant="outline" onClick={() => navigator.clipboard?.writeText(customerInvite.inviteUrl)}>Copia link</Button>
                 </div>
               </div>

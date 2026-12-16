@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { openStaffWhatsApp, StaffWhatsAppLink } from '../components/StaffWhatsApp';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
   findOpenPetBooking,
@@ -925,7 +926,7 @@ export default function Calendar() {
     const url = getAppointmentWhatsAppUrl(selectedItem);
     if (!url) { showModalError('Numero cliente non disponibile per WhatsApp.'); return; }
     clearModalFeedback();
-    window.open(url, '_blank', 'noopener,noreferrer');
+    openStaffWhatsApp(url);
     showModalSuccess('Promemoria aperto in WhatsApp.');
   };
 
@@ -983,7 +984,7 @@ export default function Calendar() {
             <p className="gh-body gh-pre-wrap">{whatsappDraft.message}</p>
             <p className="gh-meta">Il salvataggio è concluso; il messaggio non risulta inviato finché non lo mandi da WhatsApp.</p>
             <div className="gh-inline-actions">
-              {whatsappDraft.url ? <a className="gh-btn gh-btn--whatsapp" href={whatsappDraft.url} target="_blank" rel="noreferrer">Apri WhatsApp</a> : null}
+              {whatsappDraft.url ? <StaffWhatsAppLink webUrl={whatsappDraft.url} /> : null}
               <Button staff variant="outline" onClick={() => navigator.clipboard?.writeText(whatsappDraft.message)}>Copia messaggio</Button>
             </div>
           </Panel>

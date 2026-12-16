@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { openStaffWhatsApp } from '../components/StaffWhatsApp';
 import { useNavigate } from 'react-router-dom';
 import {
   Button,
@@ -143,7 +144,7 @@ export default function Contacts() {
       return;
     }
 
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    openStaffWhatsApp(whatsappUrl);
 
     if (DEMO_MODE || contact.status !== 'lead') return;
 
