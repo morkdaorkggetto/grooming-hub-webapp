@@ -248,6 +248,30 @@ Dal 1° settembre in poi il lavoro è **correzione a caldo di quella vista**, gu
 
 ## Cronologia
 
+### 16 dicembre 2026 — WhatsApp sull'iMac del salone: Sierra Chat (SC-01, GH-121)
+
+**Attori**: Luigi, Cowork, Codex.
+
+**Fatti misurati**:
+- L'iMac del salone ha macOS High Sierra e Chrome 116.0.5845.187, l'ultima versione per quel sistema: il gestionale gira in un browser senza correzioni di sicurezza dal 2023.
+- Luigi ha costruito con Codex **Sierra Chat**, un'app WhatsApp Web basata su Firefox 115.47.0 ESR (compilato il 1/12/2026), già collegata all'account di Davide sull'iMac. Sorgenti e app nella root, fuori dal repository.
+- Audit della regia sulla 0.5: profilo protetto e fuori dal pacchetto, firma di Mozilla verificata in costruzione, contatore del Dock in sola lettura. Da sistemare: segnalatore di crash attivo; nessun aggiornamento automatico (si ricostruisce a ogni nuova 115 ESR).
+
+**Decisioni di Luigi**:
+- Strada A ora: i pulsanti WhatsApp del gestionale aprono Sierra Chat sull'iMac, con un interruttore per apparecchio. Strada B (il gestionale dentro Sierra Chat, al posto di Chrome 116) rinviata: richiede di adattare a Firefox 115 le 5 regole CSS con `:has()`, fra cui l'archivio di `GH-120`.
+- Davide usi Chrome sull'iMac solo per il gestionale, finché resta la 116.
+
+**Lavori completati**:
+- `SC-01` (Codex, nella chat che ha costruito l'app): Sierra Chat 0.6 in `Sierra Chat 0.6 - app/`, con l'indirizzo `sierrachat://send?phone=…&text=…`, solo numero e testo, segnalatore di crash spento, stesso profilo della 0.5. Prove su Apple Silicon superate nei tre stati (davanti, nascosta, chiusa). 0.5 intatta. Verificata dalla regia alle 19:12.
+- `GH-121` (Codex, commit `ab19ed5`): interruttore «Su questo computer apri WhatsApp con Sierra Chat» nella Dashboard, spento per impostazione; vale solo per i pulsanti dello staff; app cliente, tessera pubblica e portale invariati. Verificato dalla regia alle 19:28.
+
+**Aperto**:
+- Prova sull'iMac: installare la 0.6 estraendo lo ZIP in Applicazioni (fuori da cartelle sincronizzate), prova con `open 'sierrachat://…'`, poi, dopo il deploy, accendere l'interruttore e provare dai pulsanti.
+- Una bozza o una chiamata in corso in WhatsApp si interrompono quando un pulsante apre una chat nuova: dirlo a Davide.
+- Strada B, quando Luigi la riprende.
+
+---
+
 ### 15 dicembre 2026 — L'archivio delle richieste (CD-14, GH-120)
 
 **Attori**: Luigi, Davide (per iscritto), Cowork, chat UI, Codex.
